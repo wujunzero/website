@@ -10,7 +10,7 @@
     "feeds": "node scripts/generate-feeds.js"
   },
   "dependencies": {
-    "@11ty/eleventy": "^3.0.0"
+    "@11ty/eleventy": "^3.2.0"
   },
   "engines": {
     "node": ">=20"
